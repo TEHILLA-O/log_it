@@ -1,21 +1,21 @@
-# Daily FinTech Signal Tracker — 2026-11-29
+# Daily FinTech Signal Tracker — 2026-11-30
 
 ## Snapshot
-- BTC/USD: 60050.00
-- ETH/USD: 1663.80
-- GBP/USD: 1.3122
+- BTC/USD: 58632.00
+- ETH/USD: 1636.72
+- GBP/USD: 1.3048
 
 ## Day-over-day movement
-- BTC/USD: +0.92%
-- ETH/USD: +0.78%
-- GBP/USD: +0.00%
+- BTC/USD: -2.36%
+- ETH/USD: -1.63%
+- GBP/USD: -0.56%
 
 ## 24-hour crypto movement
-- BTC 24h: +0.90%
-- ETH 24h: +0.76%
+- BTC 24h: -1.97%
+- ETH 24h: -0.90%
 
 ## Brief interpretation
-Bitcoin rose day over day, Ethereum rose, and GBP/USD was flat. This update is generated automatically from the project pipeline and committed by GitHub Actions.
+Bitcoin fell day over day, Ethereum fell, and GBP/USD fell. This update is generated automatically from the project pipeline and committed by GitHub Actions.
 
 ## Files updated
 - data/processed/history.csv
