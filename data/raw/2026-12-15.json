@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "generated_at_utc": "2026-12-15T05:13:20.864206+00:00",
+  "signals": {
+    "btc_usd": {
+      "price": 44697,
+      "change_24h_pct": -5.451189772694233,
+      "last_updated_at": 1797311526
+    },
+    "eth_usd": {
+      "price": 1380.8,
+      "change_24h_pct": -6.272051991786642,
+      "last_updated_at": 1797311526
+    },
+    "gbp_usd": {
+      "price": 1.2873,
+      "source_date": "2026-12-14"
+    }
+  }
+}
